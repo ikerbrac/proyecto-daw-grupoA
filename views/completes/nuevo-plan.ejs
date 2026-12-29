@@ -1,0 +1,20 @@
+<%- include("../partials/header") %>
+
+    <h2>Apúntate al plan</h2>
+    <form action="/planes" method="post">
+        <p><label>Nombre: <input type="text" name="nombre" required></label></p>
+        <p><label>Condicion: <select name="tipo">
+                    <option value="" disabled selected>Selecciona una opción</option>
+                    <option value="minimo">Minimo</option>
+                    <option value="persona">Persona</option>
+                    <option value="coche">Coche</option>
+                </select>
+            </label>
+        </p>
+        <p><label>Valor: <input type="text" name="valor"></label></p>
+        <p><label>Llevo Coche: <input type="checkbox" name="llevaCoche"></label></p>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <%- include("../partials/footer") %>
